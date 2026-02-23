@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Методичка для админов</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="auth-screen" class="auth-screen">
+        <div class="auth-container">
+            <h1>Методичка для админов</h1>
+            <p>Войдите через Telegram для доступа</p>
+            <div id="telegram-login-widget"></div>
+            <div id="manual-login" style="margin-top: 20px;">
+                <p style="color: #999; font-size: 14px;">Для локального тестирования:</p>
+                <input type="text" id="tg-id-input" placeholder="Ваш Telegram ID" style="width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 4px;">
+                <input type="text" id="tg-name-input" placeholder="Ваше имя" style="width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 4px;">
+                <button id="manual-login-btn" class="tg-btn">Войти</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-app" class="main-app hidden">
+        <header>
+            <div class="header-content">
+                <h1>Методичка для админов</h1>
+                <div class="user-info">
+                    <span id="user-name"></span>
+                    <button id="logout-btn">Выйти</button>
+                </div>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Поиск по методичке...">
+            </div>
+        </header>
+
+        <div class="container">
+            <nav class="sidebar">
+                <ul id="nav-menu">
+                    <li><a href="#" data-section="navigator">Навигатор</a></li>
+                    <li><a href="#" data-section="rp-terms">РП термины</a></li>
+                    <li><a href="#" data-section="rules">Правила проекта</a></li>
+                </ul>
+            </nav>
+
+            <main class="content">
+                <div id="content-area"></div>
+            </main>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
